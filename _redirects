@@ -1,3 +1,5 @@
-/writeups.html /writeups 301
-/about.html /about 301
-/index.html / 301
+/index.html https://bedtimexploit.com/ 301
+/about.html https://bedtimexploit.com/about 301
+/about/ https://bedtimexploit.com/about 301
+/writeups.html https://bedtimexploit.com/writeups 301
+/writeups/ https://bedtimexploit.com/writeups 301

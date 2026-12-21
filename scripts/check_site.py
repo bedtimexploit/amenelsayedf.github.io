@@ -115,15 +115,36 @@ for page in HTML_FILES:
 
 expected_urls = set()
 descriptions = set()
+redirects = {}
+for line in (ROOT / "_redirects").read_text(encoding="utf-8").splitlines():
+    if not line.strip() or line.lstrip().startswith("#"):
+        continue
+    source, destination, status = line.split()
+    if source in redirects:
+        ERRORS.append(f"_redirects: duplicate source {source}")
+    redirects[source] = (destination, status)
+
 for page, parser in parsers.items():
     for _attr, value in parser.refs:
         check_reference(page, value, parser.ids)
+        ref = urlsplit(value)
+        if ref.netloc in ("", "bedtimexploit.com") and ref.path:
+            if "/" + ref.path.lstrip("/") in redirects:
+                ERRORS.append(f"{page.name}: link directly to the canonical URL instead of {value}")
     if page.name == "404.html":
         if "noindex" not in parser.metadata.get("robots", ""):
             ERRORS.append("404.html must be noindex")
         continue
     url = ORIGIN + ("/" if page.name == "index.html" else "/" + page.stem)
     expected_urls.add(url)
+    aliases = ["/" + page.name]
+    if page.name != "index.html":
+        aliases.append("/" + page.stem + "/")
+    for alias in aliases:
+        if redirects.get(alias) != (url, "301"):
+            ERRORS.append(f"_redirects: expected {alias} to redirect permanently to {url}")
+    if urlsplit(url).path in redirects:
+        ERRORS.append(f"_redirects: canonical page must not redirect: {url}")
     if parser.canonicals != [url] or parser.metadata.get("og:url") != url:
         ERRORS.append(f"{page.name}: canonical and og:url must match {url}")
     if parser.h1_count != 1 or "noindex" in parser.metadata.get("robots", ""):
