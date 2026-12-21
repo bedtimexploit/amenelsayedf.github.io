@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS: list[str] = []
 HTML_FILES = sorted(ROOT.glob("*.html"))
+ORIGIN = "https://bedtimexploit.com"
 
 
 class SiteParser(HTMLParser):
@@ -21,12 +22,23 @@ class SiteParser(HTMLParser):
         self.page = page
         self.ids: set[str] = set()
         self.refs: list[tuple[str, str]] = []
+        self.canonicals: list[str] = []
+        self.metadata: dict[str, str] = {}
+        self.h1_count = 0
         self.jsonld_depth = 0
         self.jsonld: list[str] = []
         self.current_jsonld: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        if tag == "link" and values.get("rel") == "canonical":
+            self.canonicals.append(values.get("href") or "")
+        if tag == "meta":
+            key = values.get("name") or values.get("property")
+            if key:
+                self.metadata[key] = values.get("content") or ""
+        if tag == "h1":
+            self.h1_count += 1
         for attr in ("id", "name"):
             if values.get(attr):
                 self.ids.add(values[attr] or "")
@@ -55,7 +67,7 @@ def check_reference(page: Path, value: str, known_ids: set[str]) -> None:
             ERRORS.append(f"{page.relative_to(ROOT)}: missing fragment #{unquote(value[1:])}")
         return
     parsed = urlsplit(value)
-    if parsed.scheme or not parsed.path:
+    if (parsed.scheme and parsed.netloc != "bedtimexploit.com") or not parsed.path:
         return
     target_path = unquote(parsed.path)
     target = (ROOT / target_path.lstrip("/")) if target_path.startswith("/") else (page.parent / target_path)
@@ -65,6 +77,9 @@ def check_reference(page: Path, value: str, known_ids: set[str]) -> None:
         return
     if target.is_dir():
         target = target / "index.html"
+    elif not target.suffix and not target.exists() and not target_path.endswith("/"):
+        # GitHub Pages also serves e.g. about.html at /about.
+        target = target.with_suffix(".html")
     if not target.is_file():
         ERRORS.append(f"{page.relative_to(ROOT)}: missing local {parsed.scheme or 'file'} target: {value}")
         return
@@ -98,9 +113,36 @@ for page in HTML_FILES:
         except json.JSONDecodeError as exc:
             ERRORS.append(f"{page.relative_to(ROOT)}: invalid JSON-LD: {exc}")
 
+expected_urls = set()
+descriptions = set()
 for page, parser in parsers.items():
     for _attr, value in parser.refs:
         check_reference(page, value, parser.ids)
+    if page.name == "404.html":
+        if "noindex" not in parser.metadata.get("robots", ""):
+            ERRORS.append("404.html must be noindex")
+        continue
+    url = ORIGIN + ("/" if page.name == "index.html" else "/" + page.stem)
+    expected_urls.add(url)
+    if parser.canonicals != [url] or parser.metadata.get("og:url") != url:
+        ERRORS.append(f"{page.name}: canonical and og:url must match {url}")
+    if parser.h1_count != 1 or "noindex" in parser.metadata.get("robots", ""):
+        ERRORS.append(f"{page.name}: expected an indexable page with one h1")
+    description = parser.metadata.get("description")
+    if not description or description in descriptions:
+        ERRORS.append(f"{page.name}: missing or duplicate description")
+    descriptions.add(description)
+
+try:
+    sitemap = ET.parse(ROOT / "sitemap.xml")
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    xml_urls = [loc.text for loc in sitemap.findall("s:url/s:loc", ns)]
+    txt_urls = (ROOT / "sitemap.txt").read_text(encoding="utf-8").splitlines()
+    for filename, urls in (("sitemap.xml", xml_urls), ("sitemap.txt", txt_urls)):
+        if set(urls) != expected_urls or len(urls) != len(expected_urls):
+            ERRORS.append(f"{filename}: list each canonical page exactly once")
+except (OSError, ET.ParseError) as exc:
+    ERRORS.append(f"sitemap check failed: {exc}")
 
 for manifest in sorted(ROOT.rglob("*.json")):
     try:
@@ -130,4 +172,4 @@ if ERRORS:
         print(f"- {error}")
     sys.exit(1)
 
-print(f"Static site validation passed: {len(HTML_FILES)} HTML pages, local links/fragments, JSON/JSON-LD, XML and bedtimexploit.com CNAME.")
+print(f"Static site validation passed: {len(HTML_FILES)} HTML pages, links, metadata, sitemaps, JSON/JSON-LD, XML and CNAME.")

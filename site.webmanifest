@@ -1,7 +1,7 @@
 {
-  "name": "Amen Elsayed",
-  "short_name": "Amen",
-  "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+  "name": "Amen Elsayed (bedtimexploit)",
+  "short_name": "bedtimexploit",
+  "description": "Security research and bug bounty writeups by Amen Elsayed, founder and cybersecurity lead at ctrldone.",
   "id": "/",
   "start_url": "/",
   "scope": "/",

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amen Elsayed | Security Researcher</title>
-<meta name="description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<title>Amen Elsayed (bedtimexploit) | Application Security Researcher</title>
+<meta name="description" content="Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.">
 <meta name="author" content="Amen Elsayed">
 <meta name="application-name" content="Amen Elsayed">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -25,10 +25,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Amen Elsayed">
+<meta property="og:site_name" content="bedtimexploit">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Amen Elsayed | Security Researcher">
-<meta property="og:description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<meta property="og:title" content="Amen Elsayed (bedtimexploit) | Application Security Researcher">
+<meta property="og:description" content="Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.">
 <meta property="og:url" content="https://bedtimexploit.com/">
 <meta property="og:image" content="https://bedtimexploit.com/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -36,8 +36,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Amen Elsayed | Security Researcher">
-<meta name="twitter:description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<meta name="twitter:title" content="Amen Elsayed (bedtimexploit) | Application Security Researcher">
+<meta name="twitter:description" content="Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.">
 <meta name="twitter:image" content="https://bedtimexploit.com/og-image.png">
 <meta name="twitter:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:creator" content="@amenelsayed_">
@@ -61,7 +61,7 @@
       "url": "https://bedtimexploit.com/",
       "image": "https://bedtimexploit.com/og-image.png",
       "jobTitle": "Security Researcher",
-      "description": "Amen Elsayed is a security researcher focused on identity, access control, and application logic.",
+      "description": "Amen Elsayed (bedtimexploit) is a security researcher who founded ctrldone and leads cybersecurity there.",
       "knowsAbout": [
         "Application Security",
         "Identity and Access Control",
@@ -76,25 +76,34 @@
         "https://linkedin.com/in/amenelsayed",
         "https://x.com/amenelsayed_",
         "https://medium.com/@bedtimexploit"
-      ]
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "founder": {
+          "@id": "https://bedtimexploit.com/#person"
+        },
+        "name": "ctrldone",
+        "url": "https://ctrldone.net/"
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://bedtimexploit.com/#website",
       "url": "https://bedtimexploit.com/",
-      "name": "Amen Elsayed",
-      "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+      "name": "bedtimexploit",
+      "description": "Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://bedtimexploit.com/#person"
-      }
+      },
+      "alternateName": "Amen Elsayed"
     },
     {
       "@type": "WebPage",
       "@id": "https://bedtimexploit.com/#webpage",
       "url": "https://bedtimexploit.com/",
-      "name": "Amen Elsayed | Security Researcher",
-      "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+      "name": "Amen Elsayed (bedtimexploit) | Application Security Researcher",
+      "description": "Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://bedtimexploit.com/#website"
@@ -102,12 +111,13 @@
       "primaryImageOfPage": "https://bedtimexploit.com/og-image.png",
       "about": {
         "@id": "https://bedtimexploit.com/#person"
-      }
+      },
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "ItemList",
       "@id": "https://bedtimexploit.com/#writeups",
-      "name": "Selected writeups",
+      "name": "Bug bounty writeups by Amen Elsayed",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -117,24 +127,11 @@
             "@id": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
             "headline": "Zero-Click ATO: How a Single Accent Mark Led to Account Takeovers",
             "url": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
-            "description": "One accent mark. Two accounts merged. Me, sitting in the second one. The email parser had opinions.",
+            "description": "Two email addresses differed by one accent. The app treated them as the same identity, and I ended up in the other account without its owner doing a thing.",
             "datePublished": "2026-05-05T11:11:00Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
-            },
-            "publisher": {
-              "@id": "https://bedtimexploit.com/#person"
-            },
-            "image": "https://bedtimexploit.com/og-image.png",
-            "isPartOf": {
-              "@id": "https://bedtimexploit.com/#website"
-            },
-            "mainEntityOfPage": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
-            "keywords": [
-              "account takeover",
-              "security research",
-              "application security"
-            ]
+            }
           }
         },
         {
@@ -145,24 +142,11 @@
             "@id": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
             "headline": "Logic Over Locks: How I Unlocked Premium Features on a Free Account",
             "url": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
-            "description": "Didn't pick a lock. Told the API I was on the paid plan. It believed me.",
+            "description": "My account was still on the free plan, but the API let me use paid features. The app trusted the plan my browser sent it.",
             "datePublished": "2026-03-23T22:06:19Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
-            },
-            "publisher": {
-              "@id": "https://bedtimexploit.com/#person"
-            },
-            "image": "https://bedtimexploit.com/og-image.png",
-            "isPartOf": {
-              "@id": "https://bedtimexploit.com/#website"
-            },
-            "mainEntityOfPage": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
-            "keywords": [
-              "business logic",
-              "security research",
-              "application security"
-            ]
+            }
           }
         }
       ]
@@ -240,12 +224,12 @@
           <span id="typed" aria-hidden="true">auth and access</span><span class="caret" aria-hidden="true"></span>
         </div>
         <p class="hero-copy">
-          I break the part of an app that decides who you are. The trust checks between a user
-          and everything they can reach. When one of them quietly says yes when it should say no,
-          <b>I find it, prove it, and write it up so your devs can fix it.</b>
+          I started <a class="text-link" href="https://ctrldone.net/">ctrldone</a>. I lead cybersecurity there.
+          On HackerOne and Bugcrowd, I go by <b>bedtimexploit</b>.
+          I test web apps and APIs for bugs that let one person get into another person’s account.
         </p>
         <div class="hero-actions">
-          <a class="btn primary" href="#work">
+          <a class="btn primary" href="/writeups">
             read the writeups
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
           </a>
@@ -266,7 +250,7 @@
           <div class="term-row"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
           <div class="term-out hot">amen.elsayed</div>
           <div class="term-row"><span class="prompt">$</span> <span class="cmd">cat role.txt</span></div>
-          <div class="term-out hot">breaker</div>
+          <div class="term-out hot">founder / cybersecurity lead</div>
           <div class="term-row"><span class="prompt">$</span> <span class="cmd">date +%T</span></div>
           <div class="term-out"><span id="clock">--:--:--</span></div>
           <div class="term-row"><span class="prompt">$</span> <span class="cmd">ls writeups/</span></div>
@@ -288,10 +272,9 @@
       <div class="about-grid">
         <div class="about-copy reveal">
           <p>
-            I work on the part of a product that decides who gets in and what they can reach.
-            Identity, access, and the logic between them. I read how that decision is made, then
-            test where it holds and where it quietly doesn't. The bugs worth finding are rarely
-            the loud ones. They're the small assumption nobody checked.
+            I spend a lot of time with two accounts open side by side. If I change
+            something in one, what happens in the other? Once, a single accent
+            in an email address was enough to put me in the wrong account.
           </p>
           <p>
             My process is boring on purpose. Trace the flow, reproduce the gap, shrink it to the
@@ -299,8 +282,7 @@
             it needs a chain, I write the chain down so a developer can follow it without guessing.
           </p>
           <p>
-            I'd rather send one clean report than ten maybes. What you get is <b>the requests, the
-            impact, and a fix I would accept in review.</b>
+            <a class="text-link" href="/about">More about me and how I work</a>
           </p>
         </div>
 
@@ -343,8 +325,8 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="kicker">03 / work</span>
-        <h2>Selected writeups</h2>
-        <p class="lead">Two public bugs with the full flow, the impact, and the fix.</p>
+        <h2>Selected bug bounty <em>writeups</em></h2>
+        <p class="lead">Read the full stories on Medium or <a class="text-link" href="/writeups">browse my writeups here</a>.</p>
       </div>
 
       <div class="work-list reveal">
@@ -375,7 +357,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="kicker">04 / companies</span>
-        <h2>What I do</h2>
+        <h2>Web app and API <em>security reviews</em></h2>
         <p class="lead">Auth, access, and business logic, tested by hand.</p>
       </div>
 
@@ -437,7 +419,7 @@
         <div class="step reveal">
           <span class="step-num">01</span>
           <h3>Send the target</h3>
-          <p>Drop the URL and a login. I work out where it breaks.</p>
+          <p>Send the URL and the scope. We’ll agree on test accounts before I start.</p>
         </div>
         <div class="step reveal">
           <span class="step-num">02</span>

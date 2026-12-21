@@ -19,6 +19,11 @@
     "key_research": [
       "Account Takeover via Email Normalization",
       "Logic Flaws in Premium Feature Gating"
-    ]
+    ],
+    "affiliation": {
+      "name": "ctrldone",
+      "url": "https://ctrldone.net/",
+      "role": "Founder and Cybersecurity Lead"
+    }
   }
 }

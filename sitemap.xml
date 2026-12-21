@@ -3,24 +3,17 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bedtimexploit.com/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://bedtimexploit.com/og-image.png</image:loc>
-      <image:title>Amen Elsayed, security researcher</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://bedtimexploit.com/about</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://bedtimexploit.com/writeups</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Writeups | Amen Elsayed</title>
-<meta name="description" content="Security research writeups by Amen Elsayed on account takeover and application logic.">
+<title>Bug Bounty Writeups | Account Takeover and Business Logic</title>
+<meta name="description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
 <meta name="author" content="Amen Elsayed">
 <meta name="application-name" content="Amen Elsayed">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -25,10 +25,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Amen Elsayed">
+<meta property="og:site_name" content="bedtimexploit">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Writeups | Amen Elsayed">
-<meta property="og:description" content="Security research writeups by Amen Elsayed on account takeover and application logic.">
+<meta property="og:title" content="Bug Bounty Writeups | Account Takeover and Business Logic">
+<meta property="og:description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
 <meta property="og:url" content="https://bedtimexploit.com/writeups">
 <meta property="og:image" content="https://bedtimexploit.com/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -36,8 +36,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Writeups | Amen Elsayed">
-<meta name="twitter:description" content="Security research writeups by Amen Elsayed on account takeover and application logic.">
+<meta name="twitter:title" content="Bug Bounty Writeups | Account Takeover and Business Logic">
+<meta name="twitter:description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
 <meta name="twitter:image" content="https://bedtimexploit.com/og-image.png">
 <meta name="twitter:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:creator" content="@amenelsayed_">
@@ -54,9 +54,9 @@
       "@type": "CollectionPage",
       "@id": "https://bedtimexploit.com/writeups",
       "url": "https://bedtimexploit.com/writeups",
-      "name": "Writeups by Amen Elsayed",
-      "description": "Security research writeups by Amen Elsayed on account takeover and application logic.",
-      "dateModified": "2026-12-05T00:00:00+00:00",
+      "name": "Bug Bounty Writeups | Account Takeover and Business Logic",
+      "description": "Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.",
+      "dateModified": "2026-12-21",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://bedtimexploit.com/#website"
@@ -72,7 +72,7 @@
     {
       "@type": "ItemList",
       "@id": "https://bedtimexploit.com/writeups#writeups",
-      "name": "Selected writeups",
+      "name": "Bug bounty writeups by Amen Elsayed",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -82,24 +82,11 @@
             "@id": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
             "headline": "Zero-Click ATO: How a Single Accent Mark Led to Account Takeovers",
             "url": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
-            "description": "One accent mark. Two accounts merged. Me, sitting in the second one. The email parser had opinions.",
+            "description": "Two email addresses differed by one accent. The app treated them as the same identity, and I ended up in the other account without its owner doing a thing.",
             "datePublished": "2026-05-05T11:11:00Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
-            },
-            "publisher": {
-              "@id": "https://bedtimexploit.com/#person"
-            },
-            "image": "https://bedtimexploit.com/og-image.png",
-            "isPartOf": {
-              "@id": "https://bedtimexploit.com/#website"
-            },
-            "mainEntityOfPage": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
-            "keywords": [
-              "account takeover",
-              "security research",
-              "application security"
-            ]
+            }
           }
         },
         {
@@ -110,24 +97,11 @@
             "@id": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
             "headline": "Logic Over Locks: How I Unlocked Premium Features on a Free Account",
             "url": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
-            "description": "Didn't pick a lock. Told the API I was on the paid plan. It believed me.",
+            "description": "My account was still on the free plan, but the API let me use paid features. The app trusted the plan my browser sent it.",
             "datePublished": "2026-03-23T22:06:19Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
-            },
-            "publisher": {
-              "@id": "https://bedtimexploit.com/#person"
-            },
-            "image": "https://bedtimexploit.com/og-image.png",
-            "isPartOf": {
-              "@id": "https://bedtimexploit.com/#website"
-            },
-            "mainEntityOfPage": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
-            "keywords": [
-              "business logic",
-              "security research",
-              "application security"
-            ]
+            }
           }
         }
       ]
@@ -143,7 +117,7 @@
       "url": "https://bedtimexploit.com/",
       "image": "https://bedtimexploit.com/og-image.png",
       "jobTitle": "Security Researcher",
-      "description": "Amen Elsayed is a security researcher focused on identity, access control, and application logic.",
+      "description": "Amen Elsayed (bedtimexploit) is a security researcher who founded ctrldone and leads cybersecurity there.",
       "knowsAbout": [
         "Application Security",
         "Identity and Access Control",
@@ -158,18 +132,27 @@
         "https://linkedin.com/in/amenelsayed",
         "https://x.com/amenelsayed_",
         "https://medium.com/@bedtimexploit"
-      ]
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "founder": {
+          "@id": "https://bedtimexploit.com/#person"
+        },
+        "name": "ctrldone",
+        "url": "https://ctrldone.net/"
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://bedtimexploit.com/#website",
       "url": "https://bedtimexploit.com/",
-      "name": "Amen Elsayed",
-      "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+      "name": "bedtimexploit",
+      "description": "Amen Elsayed (bedtimexploit) founded ctrldone and leads cybersecurity there. Read his bug bounty writeups on account takeover and API access control.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://bedtimexploit.com/#person"
-      }
+      },
+      "alternateName": "Amen Elsayed"
     },
     {
       "@type": "BreadcrumbList",
@@ -248,19 +231,19 @@
 <main id="main">
   <section class="page">
     <div class="wrap">
-      <div class="page-head reveal">
-        <span class="kicker">writeups</span>
-        <h1>Selected <em>writeups</em></h1>
-        <p class="lead">Two public bugs with the full flow, the impact, and the fix.</p>
+      <div class="page-head">
+        <span class="kicker">Amen Elsayed / bedtimexploit</span>
+        <h1>Bug bounty <em>writeups</em></h1>
+        <p class="lead">One bug put me in someone else’s account. The other gave my free account a paid plan’s perks. Both writeups open on Medium.</p>
       </div>
 
-      <div class="work-list reveal">
+      <div class="work-list">
         <a class="work-row" href="https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448" target="_blank" rel="noopener">
           <span class="work-num">01</span>
           <div class="work-body">
-            <span class="work-tag">account takeover</span>
-            <h3>Zero-click ATO via email normalization</h3>
-            <p>One accent mark. Two accounts merged. Me, sitting in the second one. The email parser had opinions.</p>
+            <span class="work-tag">account takeover · <time datetime="2026-05-05">5 May 2026</time></span>
+            <h2>Zero-click account takeover via email normalization</h2>
+            <p>Two email addresses differed by one accent. The app treated them as the same identity, and I ended up in the other account without its owner doing a thing.</p>
           </div>
           <span class="work-go"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
         </a>
@@ -268,9 +251,9 @@
         <a class="work-row" href="https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5" target="_blank" rel="noopener">
           <span class="work-num">02</span>
           <div class="work-body">
-            <span class="work-tag">business logic</span>
-            <h3>Premium features on a free plan</h3>
-            <p>Didn't pick a lock. Told the API I was on the paid plan. It believed me.</p>
+            <span class="work-tag">business logic · <time datetime="2026-03-23">23 Mar 2026</time></span>
+            <h2>How a business logic flaw unlocked premium features</h2>
+            <p>My account was still on the free plan, but the API let me use paid features. The app trusted the plan my browser sent it.</p>
           </div>
           <span class="work-go"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
         </a>

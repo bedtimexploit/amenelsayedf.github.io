@@ -1,11 +1,11 @@
 # Amen Elsayed
 
-> Security researcher working on identity, access control, and application logic.
+> Amen Elsayed (bedtimexploit) founded [ctrldone](https://ctrldone.net/) and leads cybersecurity there. He writes about access control and business logic.
 
 ## Pages
 - [Home](https://bedtimexploit.com/): portfolio, focus, and selected writeups
-- [About](https://bedtimexploit.com/about.html): background and how a job runs
-- [Writeups](https://bedtimexploit.com/writeups.html): public research
+- [About](https://bedtimexploit.com/about): background and how a job runs
+- [Writeups](https://bedtimexploit.com/writeups): public research
 
 ## Profiles
 - HackerOne: https://hackerone.com/bedtimexploit
