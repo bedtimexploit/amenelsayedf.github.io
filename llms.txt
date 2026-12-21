@@ -1,6 +1,6 @@
 # Amen Elsayed
 
-> Amen Elsayed (bedtimexploit) founded [ctrldone](https://ctrldone.net/) and leads cybersecurity there. He writes about access control and business logic.
+> Amen Elsayed (bedtimexploit) is a security researcher who writes about access control and business logic. He is co-founder and cybersecurity lead at [ctrldone](https://ctrldone.net/).
 
 ## Pages
 - [Home](https://bedtimexploit.com/): portfolio, focus, and selected writeups

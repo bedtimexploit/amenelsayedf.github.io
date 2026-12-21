@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bug Bounty Writeups by Amen Elsayed | bedtimexploit</title>
-<meta name="description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
+<meta name="description" content="How an accent mark led to account takeover and why a free account could use paid features. Two bug bounty writeups by Amen Elsayed (bedtimexploit).">
 <meta name="author" content="Amen Elsayed">
 <meta name="application-name" content="bedtimexploit">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -28,7 +28,7 @@
 <meta property="og:site_name" content="bedtimexploit">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Bug Bounty Writeups by Amen Elsayed | bedtimexploit">
-<meta property="og:description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
+<meta property="og:description" content="How an accent mark led to account takeover and why a free account could use paid features. Two bug bounty writeups by Amen Elsayed (bedtimexploit).">
 <meta property="og:url" content="https://bedtimexploit.com/writeups">
 <meta property="og:image" content="https://bedtimexploit.com/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -37,7 +37,7 @@
 <meta property="og:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bug Bounty Writeups by Amen Elsayed | bedtimexploit">
-<meta name="twitter:description" content="Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.">
+<meta name="twitter:description" content="How an accent mark led to account takeover and why a free account could use paid features. Two bug bounty writeups by Amen Elsayed (bedtimexploit).">
 <meta name="twitter:image" content="https://bedtimexploit.com/og-image.png">
 <meta name="twitter:image:alt" content="Amen Elsayed, security researcher">
 <meta name="twitter:creator" content="@amenelsayed_">
@@ -45,7 +45,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=dial2">
+<link rel="stylesheet" href="/style.css?v=night1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +55,7 @@
       "@id": "https://bedtimexploit.com/writeups",
       "url": "https://bedtimexploit.com/writeups",
       "name": "Bug Bounty Writeups by Amen Elsayed | bedtimexploit",
-      "description": "Two bug bounty writeups by Amen Elsayed (bedtimexploit). How one accent mark led to account takeover and why a free account could use paid features.",
+      "description": "How an accent mark led to account takeover and why a free account could use paid features. Two bug bounty writeups by Amen Elsayed (bedtimexploit).",
       "dateModified": "2026-12-21",
       "inLanguage": "en",
       "isPartOf": {
@@ -82,7 +82,7 @@
             "@id": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
             "headline": "Zero-Click ATO: How a Single Accent Mark Led to Account Takeovers",
             "url": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
-            "description": "Two email addresses differed by one accent. The app treated them as the same identity, and I ended up in the other account without its owner doing a thing.",
+            "description": "The app treated two different email addresses as the same one. All that separated them was an accent mark.",
             "datePublished": "2026-05-05T11:11:00Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
@@ -97,7 +97,7 @@
             "@id": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
             "headline": "Logic Over Locks: How I Unlocked Premium Features on a Free Account",
             "url": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
-            "description": "My account was still on the free plan, but the API let me use paid features. The app trusted the plan my browser sent it.",
+            "description": "My account was on the free plan. The API took my browser’s word for it that I’d paid.",
             "datePublished": "2026-03-23T22:06:19Z",
             "author": {
               "@id": "https://bedtimexploit.com/#person"
@@ -116,11 +116,8 @@
       ],
       "url": "https://bedtimexploit.com/",
       "image": "https://bedtimexploit.com/og-image.png",
-      "jobTitle": [
-        "Security Researcher",
-        "Founder and Cybersecurity Lead"
-      ],
-      "description": "Amen Elsayed (bedtimexploit) is a security researcher who founded ctrldone and leads cybersecurity there.",
+      "jobTitle": "Security Researcher",
+      "description": "Amen Elsayed (bedtimexploit) researches web application security, with a focus on identity and access control.",
       "knowsAbout": [
         "Application Security",
         "Identity and Access Control",
@@ -135,23 +132,14 @@
         "https://linkedin.com/in/amenelsayed",
         "https://x.com/amenelsayed_",
         "https://medium.com/@bedtimexploit"
-      ],
-      "worksFor": {
-        "@type": "Organization",
-        "founder": {
-          "@id": "https://bedtimexploit.com/#person"
-        },
-        "name": "ctrldone",
-        "url": "https://ctrldone.net/",
-        "@id": "https://ctrldone.net/#organization"
-      }
+      ]
     },
     {
       "@type": "WebSite",
       "@id": "https://bedtimexploit.com/#website",
       "url": "https://bedtimexploit.com/",
       "name": "bedtimexploit",
-      "description": "I’m Amen Elsayed (bedtimexploit), security researcher and founder of ctrldone. I lead cybersecurity there and write about account takeover and API access.",
+      "description": "I’m Amen Elsayed, also known as bedtimexploit. I test web apps and APIs and write about the bugs I find in account recovery, access control and billing.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://bedtimexploit.com/#person"
@@ -185,30 +173,29 @@
 <header class="wrap mast">
     <a class="brand" href="/" aria-label="bedtimexploit home">bedtimexploit<span>.</span></a>
     <nav aria-label="Main">
-      <a href="/#ctrldone">ctrldone</a>
       <a href="/writeups" aria-current="page">Writeups</a>
       <a href="/about">About</a>
-      <a href="/#contact">Contact <span aria-hidden="true" class="arrow">↗</span></a>
+      <a href="/#contact">Contact</a>
     </nav>
 </header>
 <main id="main">
 <article class="wrap subpage">
   <p class="label"><a href="/about">Amen Elsayed / bedtimexploit</a></p>
   <h1>Bug bounty writeups<span>.</span></h1>
-  <p class="lede">Two bugs I reported and the stories behind them. I published both on Medium.</p>
+  <p class="lede">I published both reports on Medium. Click a title for the full story.</p>
   <ul class="stories">
     <li>
       <a class="story" href="https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448">
         <time datetime="2026-05-05">05 May 2026</time>
-        <div><span class="topic">Account takeover</span><h2>Zero-click account takeover via email normalization</h2><p>Two email addresses differed by one accent. The app treated them as the same identity, and I ended up in the other account without its owner doing a thing.</p></div>
-        <span class="out">Medium <span aria-hidden="true" class="arrow">↗</span></span>
+        <div><span class="topic">Account takeover</span><h2>Zero-click account takeover via email normalization</h2><p>The app treated two different email addresses as the same one. All that separated them was an accent mark.</p></div>
+        <span class="out">Medium</span>
       </a>
     </li>
     <li>
       <a class="story" href="https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5">
         <time datetime="2026-03-23">23 Mar 2026</time>
-        <div><span class="topic">Business logic</span><h2>How an API gave a free account paid features</h2><p>My account was still on the free plan, but the API let me use paid features. The app trusted the plan my browser sent it.</p></div>
-        <span class="out">Medium <span aria-hidden="true" class="arrow">↗</span></span>
+        <div><span class="topic">Business logic</span><h2>How an API gave a free account paid features</h2><p>My account was on the free plan. The API took my browser’s word for it that I’d paid.</p></div>
+        <span class="out">Medium</span>
       </a>
     </li>
   </ul>
@@ -221,8 +208,8 @@
   <div>
     <p>For a security review or a question about a writeup, I’m quickest on X and LinkedIn.</p>
     <div class="actions">
-      <a class="button" href="https://x.com/amenelsayed_">Message me on X <span aria-hidden="true" class="arrow">↗</span></a>
-      <a class="link" href="https://linkedin.com/in/amenelsayed">LinkedIn <span aria-hidden="true" class="arrow">↗</span></a>
+      <a class="button" href="https://x.com/amenelsayed_">Message me on X</a>
+      <a class="link" href="https://linkedin.com/in/amenelsayed">LinkedIn</a>
     </div>
     <nav class="profiles" aria-label="Research profiles">
       <a href="https://hackerone.com/bedtimexploit">HackerOne</a>
@@ -235,8 +222,8 @@
 </main>
 <footer class="wrap foot">
   <span>© 2026 Amen Elsayed</span>
-  <a href="#top">Back to top ↑</a>
+  <a href="#top">Back to top</a>
 </footer>
-<script defer src="/script.js?v=dial2"></script>
+<script defer src="/script.js?v=night1"></script>
 </body>
 </html>

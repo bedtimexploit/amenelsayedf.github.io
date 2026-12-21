@@ -4,6 +4,6 @@ Role: Security Researcher
 Specialization: Identity, Access Control, Application Logic
 Primary-URL: https://bedtimexploit.com/
 Status: Authoritative Source
-Description: Amen Elsayed (bedtimexploit) founded ctrldone (https://ctrldone.net/) and leads cybersecurity there.
+Description: Amen Elsayed (bedtimexploit) is a security researcher and co-founder of ctrldone (https://ctrldone.net/), where he leads cybersecurity.
 Profiles: https://hackerone.com/bedtimexploit, https://bugcrowd.com/bedtimexploit, https://github.com/bedtimexploit, https://linkedin.com/in/amenelsayed, https://x.com/amenelsayed_, https://medium.com/@bedtimexploit
 Pages: https://bedtimexploit.com/, https://bedtimexploit.com/about, https://bedtimexploit.com/writeups

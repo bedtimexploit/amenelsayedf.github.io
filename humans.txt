@@ -1,6 +1,6 @@
 /* TEAM */
 Name: Amen Elsayed
-Role: Security Researcher, Founder and Cybersecurity Lead at ctrldone
+Role: Security Researcher, Co-founder and Cybersecurity Lead at ctrldone
 Site: https://bedtimexploit.com/
 
 /* PROFILES */
